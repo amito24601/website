@@ -40,7 +40,15 @@
         "@type": "Person",
         "name": "Ami To"
       },
-      "url": "https://www.circuitbreakerpsychology.com/"
+      "url": "https://www.circuitbreakerpsychology.com/",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://www.circuitbreakerpsychology.com/episodes?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
     },
     {
       "@type": "PodcastSeries",
@@ -53,7 +61,7 @@
       "webFeed": "https://feeds.redcircle.com/11bf7df2-88cf-4677-8a74-20e997215514",
       "image": "https://media.redcircle.com/images/2025/11/1/15/ef82cd42-ad60-46ed-b80f-6afe0885bd1d_logo.jpg",
       "inLanguage": "en",
-      "numberOfEpisodes": 45,
+      "numberOfEpisodes": 46,
       "genre": [
         "Psychology",
         "Science"
@@ -171,6 +179,70 @@
       <img class="phones" src="assets/headphones.jpg" alt="">
     </section>
 
+    <section class="home-find" aria-labelledby="show-heading">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">The show</p>
+          <h2 id="show-heading">Why do we think, feel and behave the way we do?</h2>
+        </header>
+        <div class="home-copy">
+          <p>And how much of what drives our everyday choices and decisions happens without us even realising it?</p>
+          <p><em>Circuit Breaker: Rewiring Your Decisions</em> is a psychology podcast exploring behavioural psychology, cognitive biases and the fascinating experiments that reveal how the human mind works. Each episode uncovers the hidden psychological influences behind our everyday choices, decision-making, relationships and behaviour.</p>
+          <p>From the <a href="episode/invisible-gorilla-experiment.html">Invisible Gorilla</a> and <a href="episode/milgram-obedience-experiments.html">Milgram’s obedience experiments</a> to <a href="episode/confirmation-bias.html">confirmation bias</a>, the <a href="episode/dunning-kruger-effect.html">Dunning-Kruger Effect</a> and the psychology of persuasion, we explore the research behind why we think the way we do, how we respond to the world around us, and what shapes the decisions we make.</p>
+        </div>
+        <form class="episode-search" action="episodes.html" method="get" role="search">
+          <label class="sr-only" for="home-query">Search episodes</label>
+          <input id="home-query" type="search" name="q" placeholder="Search episodes" autocomplete="off" enterkeyhint="search">
+          <button type="submit">Search</button>
+        </form>
+        <div class="home-listen">
+          <p class="eyebrow">Listen</p>
+          <div class="platforms">
+            <a class="platform" href="https://podcasts.apple.com/us/podcast/circuit-breaker-rewiring-your-decisions/id1850159316" target="_blank" rel="noopener">Apple Podcasts</a>
+            <a class="platform" href="https://open.spotify.com/show/7aeuiRgmbss8040D9vO2NW" target="_blank" rel="noopener">Spotify</a>
+            <a class="platform" href="https://redcircle.com/shows/circuit-breaker-rewiring-your-decisions" target="_blank" rel="noopener">RedCircle</a>
+            <a class="platform" href="https://www.amazon.com/Circuit-Breaker-Rewiring-Your-Decisions/dp/B0FYYY254L" target="_blank" rel="noopener">Amazon Music</a>
+          </div>
+        </div>
+        <h2 class="home-list-title">Recent episodes</h2>
+        <ul class="home-recent">
+        <li>
+          <a href="episode/learned-helplessness.html">Learned Helplessness: When We Stop Believing We Can Change Things</a>
+          <time datetime="2026-11-28">28 Nov 2026</time>
+        </li>
+        <li>
+          <a href="episode/stocking-position-study.html">The Stocking Position Study: Why We Make Decisions Without Knowing Why</a>
+          <time datetime="2026-11-21">21 Nov 2026</time>
+        </li>
+        <li>
+          <a href="episode/eyes-on-the-wall-study.html">The Eyes on the Wall Study: The Surprising Power of Being Watched</a>
+          <time datetime="2026-11-14">14 Nov 2026</time>
+        </li>
+        <li>
+          <a href="episode/invisible-gorilla-experiment.html">The Invisible Gorilla Study: Why We Miss What’s Right in Front of Us</a>
+          <time datetime="2026-11-07">7 Nov 2026</time>
+        </li>
+        <li>
+          <a href="episode/illusion-of-control.html">The Illusion of Control: Why We Think We Can Control Random Events</a>
+          <time datetime="2026-10-31">31 Oct 2026</time>
+        </li>
+        <li>
+          <a href="episode/lost-in-the-mall-experiment.html">The Lost in the Mall Study: Can You Remember Something That Never Happened?</a>
+          <time datetime="2026-10-17">17 Oct 2026</time>
+        </li>
+        <li>
+          <a href="episode/barnum-forer-effect.html">The Barnum-Forer Effect: Why Personality Descriptions Describe You Perfectly</a>
+          <time datetime="2026-10-03">3 Oct 2026</time>
+        </li>
+        <li>
+          <a href="episode/end-of-history-illusion.html">The End-of History Illusion: Why We Think We&#x27;ve Stopped Changing</a>
+          <time datetime="2026-09-12">12 Sep 2026</time>
+        </li>
+        </ul>
+        <p class="home-more"><a class="text-link" href="episodes.html">All 46 episodes</a></p>
+      </div>
+    </section>
+
   </main>
 
   <footer class="site-footer">
@@ -194,7 +266,7 @@
       </div>
       <p class="scrub-time"><span id="timeNow">0:00</span><span id="timeDur">0:00</span></p>
     </div>
-    <a class="text-link" id="dockLink" href="episode/stocking-position-study.html">Episode page</a>
+    <a class="text-link" id="dockLink" href="episode/learned-helplessness.html">Episode page</a>
   </div>
 
   <audio id="player" preload="none"></audio>
