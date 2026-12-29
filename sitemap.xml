@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.circuitbreakerpsychology.com/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://www.circuitbreakerpsychology.com/episodes</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://www.circuitbreakerpsychology.com/about</loc>
@@ -41,6 +41,10 @@
   <url>
     <loc>https://www.circuitbreakerpsychology.com/episode/chameleon-effect</loc>
     <lastmod>2026-07-25</lastmod>
+  </url>
+  <url>
+    <loc>https://www.circuitbreakerpsychology.com/episode/cognitive-load</loc>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://www.circuitbreakerpsychology.com/episode/confirmation-bias</loc>
@@ -87,12 +91,20 @@
     <lastmod>2026-07-04</lastmod>
   </url>
   <url>
+    <loc>https://www.circuitbreakerpsychology.com/episode/good-samaritan-experiment</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
     <loc>https://www.circuitbreakerpsychology.com/episode/halo-and-devil-effect</loc>
     <lastmod>2026-02-14</lastmod>
   </url>
   <url>
     <loc>https://www.circuitbreakerpsychology.com/episode/harlows-monkey-experiments</loc>
     <lastmod>2026-09-05</lastmod>
+  </url>
+  <url>
+    <loc>https://www.circuitbreakerpsychology.com/episode/hedonic-treadmill</loc>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://www.circuitbreakerpsychology.com/episode/hindsight-bias</loc>
